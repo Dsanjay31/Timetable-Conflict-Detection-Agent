@@ -1,0 +1,15 @@
+session_id,day,start_time,end_time,course,faculty,room,batch,students,room_capacity
+S01,Monday,09:00,10:00,Data Structures,Dr. Priya Nair,Room 101,CS-A,58,60
+S02,Monday,09:30,10:30,Database Systems,Dr. Priya Nair,Room 102,CS-B,55,60
+S03,Monday,10:00,11:00,Operating Systems,Prof. Arjun Rao,Room 101,CS-C,62,60
+S04,Monday,11:00,12:00,Computer Networks,Prof. Kavitha S,Lab 2,CS-A,58,60
+S05,Monday,11:00,12:30,AI Fundamentals,Dr. Vikram Das,Lab 2,CS-A,58,60
+S06,Tuesday,09:00,10:00,Machine Learning,Dr. Vikram Das,Room 201,AI-A,48,50
+S07,Tuesday,09:00,10:00,Deep Learning,Prof. Meena K,Room 201,AI-B,45,50
+S08,Tuesday,11:00,12:00,Statistics,Prof. Arjun Rao,Room 102,DS-A,50,60
+S09,Wednesday,10:00,11:00,Cloud Computing,Prof. Kavitha S,Room 101,CS-B,55,60
+S10,Wednesday,10:30,11:30,Web Development,Prof. Rohan Iyer,Lab 1,CS-B,55,50
+S11,Thursday,14:00,15:00,NLP,Dr. Priya Nair,Room 201,AI-A,48,50
+S12,Thursday,14:00,15:30,Big Data,Prof. Meena K,Lab 1,DS-A,50,50
+S13,Friday,09:00,10:00,Cyber Security,Prof. Rohan Iyer,Room 102,CS-C,60,60
+S14,Friday,10:00,11:00,Software Engg,Prof. Arjun Rao,Room 101,CS-A,58,60
